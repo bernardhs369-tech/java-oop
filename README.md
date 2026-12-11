@@ -6,10 +6,10 @@ Exercises I'm solving while learning Object-Oriented Programming in Java. Each e
 
 | Folder | Main class | What it practices |
 |---|---|---|
-| `person/` | `PersonDemo` | Private attributes, constructor, getters/setters, `if/else`, input validation |
-| `product/` | `ProductDemo` | Constructor, methods with parameters, validation, changing object state |
 | `bank-account/` | `BankAccountDemo` | Private attributes, constructor, methods with business rules (`deposit`, `withdraw`), validation |
 | `media-catalog/` | `Main` | Inheritance (`extends`), method overriding (`@Override`, `super`), packages, validation with exceptions |
+| `person/` | `PersonDemo` | Private attributes, constructor, getters/setters, `if/else`, input validation |
+| `product/` | `ProductDemo` | Constructor, methods with parameters, validation, changing object state ||
 
 ## How to run
 
